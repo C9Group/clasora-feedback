@@ -1,0 +1,66 @@
+name: Feedback
+description: Share your feedback, ideas, or report a problem with Clasora
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to share your thoughts! Your feedback helps us make Clasora better for everyone.
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: I am a...
+      options:
+        - Student
+        - Teacher / Tutor
+        - Parent
+        - Just browsing
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - 💡 Idea or suggestion
+        - 🐛 Something isn't working
+        - 🙋 Question
+        - 💬 General feedback
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Tell us more
+      description: Describe your idea, the problem you ran into, or any feedback you'd like to share.
+      placeholder: "Example: It would be great if I could filter tutors by availability..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (if reporting a problem)
+      description: If something isn't working, what were you doing when it happened?
+      placeholder: |
+        1. I went to...
+        2. I clicked on...
+        3. Then I saw...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: What device were you using?
+      options:
+        - Phone
+        - Tablet
+        - Computer
+        - Not sure / not relevant
+    validations:
+      required: false
